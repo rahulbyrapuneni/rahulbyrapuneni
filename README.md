@@ -16,6 +16,18 @@ A published Python library for generating interconnected synthetic behavioral he
 - [Try the Live Playground](https://bhsim-playground.streamlit.app/)
 - [Install from PyPI](https://pypi.org/project/bhsim/)
 
+#### BHSim Web — Dataset Generator
+A browser-based app for generating and downloading synthetic behavioral health datasets, with no Python installation or API key needed. Built with React and a FastAPI backend.
+
+- [Launch BHSim Web](https://bhsim-web.vercel.app/)
+- [Web Repository](https://github.com/rahulbyrapuneni/bhsim-web)
+- [API Repository](https://github.com/rahulbyrapuneni/bhsim-api)
+
+#### PlaceFit — Location Decision Engine
+A full-stack app that compares U.S. cities and counties using Census data and ranks them by personal priorities.
+
+[View Project](https://github.com/rahulbyrapuneni/placefit)
+
 #### HealthFlow — Data Trust Platform
 A data-quality and integration platform exploring validation rules, trust scoring, audit logs, lineage, and pipeline monitoring.
 
